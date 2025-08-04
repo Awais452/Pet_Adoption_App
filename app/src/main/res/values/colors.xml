@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brown">#492418</color>
+    <color name="L_brown">#9C5A45</color>
+    <color name="L_Green">#57AE5A</color>
+    <color name="L_White">#D3C5C1</color>
+    <color name="perple">#81398E</color>
+    <color name="blue">#3184C6</color>
+        <color name="colorPrimary">#F5A623</color> <!-- A warm orange -->
+        <color name="colorPrimaryDark">#D48F1B</color>
+        <color name="colorAccent">#4A90E2</color> <!-- A friendly blue -->
+        <color name="textColor">#333333</color>
+        <color name="hintColor">#999999</color>
+
+</resources>
